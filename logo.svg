@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="72" viewBox="0 0 296 72" role="img" aria-labelledby="title">
+  <title id="title">Your Brand logo placeholder</title>
+  <rect x="2" y="2" width="68" height="68" rx="22" fill="#263c2d"/>
+  <path d="M23 48V24h8l10 13 10-13h8v24h-9V38l-9 11-9-11v10z" fill="#fff"/>
+  <text x="86" y="45" fill="#20231f" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-1">YOUR BRAND</text>
+</svg>
