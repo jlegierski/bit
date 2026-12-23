@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 300 300">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #6d7a5f;
+      }
+
+      .st1 {
+        fill: #f79245;
+      }
+    </style>
+  </defs>
+  <g id="monogram">
+    <path id="T" class="st0" d="M18.51,65.75h138.07q1.61,0,1.61,1.61v14.16q0,1.61-1.61,1.61h-66.3v149.98q0,1.6-1.61,1.6h-13.83q-1.61,0-1.61-1.6V83.13H18.51q-1.61,0-1.61-1.61v-14.16Q16.9,65.75,18.51,65.75Z"/>
+    <rect id="I" class="st1" x="107.34" y="101.15" width="16.74" height="133.56" rx="4" ry="4"/>
+    <rect id="D-stem" class="st0" x="141.46" y="101.15" width="16.74" height="99.13" rx="4" ry="4"/>
+    <path id="D-curve" class="st0" d="M177.18,65.75h21.89c46.65,0,84.48,37.82,84.48,84.48s-37.83,84.48-84.48,84.48h-56q-1.61,0-1.61-1.6v-13.84q0-1.61,1.61-1.61h56c37.23,0,67.42-30.19,67.42-67.43s-30.19-67.42-67.42-67.42h-21.89q-1.61,0-1.61-1.61v-13.84Q175.57,65.75,177.18,65.75Z"/>
+  </g>
+</svg>
